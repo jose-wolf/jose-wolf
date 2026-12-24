@@ -14,7 +14,7 @@ Também possuo base em **Java, Spring Boot e PostgreSQL**, o que me ajuda a ente
 - Planejamento, escrita de cenários (BDD / Gherkin) e gestão de casos de teste no **Qase**
 - Registro, evidências e rastreabilidade de bugs no **Jira**
 - Automação E2E Web com **Cypress e TypeScript** (Page Object Model)
-- Automação Web e de API REST com **Robot Framework** (SeleniumLibrary e RequestsLibrary)
+- Automação Web e de API REST com **Robot Framework**.
 - Integração Contínua (CI) com **GitHub Actions**
 
 ## 🛠️ Tecnologias
@@ -28,7 +28,7 @@ Também possuo base em **Java, Spring Boot e PostgreSQL**, o que me ajuda a ente
 ## Projetos em Destaque
 
 ### [Automação E2E do BugBank — Cypress e TypeScript](https://github.com/jose-wolf/josewolf-bugbank)
-- Automação ponta a ponta com **Cypress + TypeScript** no padrão **Page Object Model (POM)**, cobrindo **29 cenários** positivos e negativos (cadastro, login, home, transferência e extrato) com asserções exatas, validação de tipos (`tsc --noEmit`) e **CI no GitHub Actions**.
+- Automação ponta a ponta com **Cypress + TypeScript**, cobrindo **29 cenários** positivos e negativos (cadastro, login, home, transferência e extrato) com asserções exatas, validação de tipos (`tsc --noEmit`) e **CI no GitHub Actions**.
 - Incluiu também planejamento/execução manual com casos de teste no **Qase** e reporte de bugs no **Jira**.
 
 ### [Automação de API REST (ServeRest) — Robot Framework](https://github.com/jose-wolf/josewolf-teste-de-API-robot-framework)
