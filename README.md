@@ -13,7 +13,7 @@ Também possuo base em **Java, Spring Boot e PostgreSQL**, o que me ajuda a ente
 - Testes funcionais manuais, exploratórios e de regressão (cenários positivos e negativos)
 - Planejamento, escrita de cenários (BDD / Gherkin) e gestão de casos de teste no **Qase**
 - Registro, evidências e rastreabilidade de bugs no **Jira**
-- Automação E2E Web com **Cypress e TypeScript** (Page Object Model)
+- Automação E2E Web com **Cypress e TypeScript**.
 - Automação Web e de API REST com **Robot Framework**.
 - Integração Contínua (CI) com **GitHub Actions**
 
